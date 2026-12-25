@@ -1,0 +1,16 @@
+{
+  "project": "CausalAI",
+  "data_status": "synthetic demonstration data",
+  "anomaly_rows_flagged": 100,
+  "candidate_hypothesis": "reduced cooling efficiency may contribute to higher machine temperature",
+  "supporting_context": [
+    "known synthetic data-generating mechanism includes cooling_efficiency -> machine_temp_c",
+    "model-based what-if comparison is shown above"
+  ],
+  "limitations": [
+    "not real factory data",
+    "Isolation Forest flags are not root causes",
+    "scenario predictions are not validated causal effects",
+    "real-world use requires domain validation and intervention evidence"
+  ]
+}

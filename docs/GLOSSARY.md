@@ -1,0 +1,11 @@
+# Glossary
+- **Causal discovery:** estimating candidate cause-effect graph structures from data under assumptions.
+- **Causal inference:** estimating effects of interventions or treatments using an identification strategy.
+- **Confounder:** a variable that influences both a candidate cause and outcome.
+- **Counterfactual:** an outcome that would have occurred under an alternative condition for a given case.
+- **DAG:** directed acyclic graph.
+- **Anomaly:** observation that differs from expected patterns; not necessarily a fault.
+- **SHD:** structural Hamming distance, a graph-structure comparison metric.
+- **PCMCI:** method family for causal discovery in time series.
+- **SCM:** structural causal model, a set of equations describing a data-generating process.
+- **Refutation:** a robustness check that challenges an estimated causal effect under alternative assumptions or data perturbations.
